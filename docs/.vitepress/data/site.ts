@@ -45,6 +45,8 @@ export interface SiteConfig {
   mottos: string[]
   /** Default primary categories shown even before posts exist in them */
   defaultCategories: string[]
+  /** Global master switch: open all navigation links (except in-page anchors & mailto) in a new tab */
+  openLinksInNewTab: boolean
   /** Visual styling map for category auto-covers and badges */
   categoryMeta: Record<string, CategoryMeta>
   /** Default fallback style for any custom category added later */
@@ -73,6 +75,7 @@ export const siteConfig: SiteConfig = {
     '慢一点没关系，把底层逻辑与世界看清就好。'
   ],
   defaultCategories: ['AI Infra', '计算机与工程', '哲学与随想'],
+  openLinksInNewTab: true,
   categoryMeta: {
     'AI Infra': {
       gradient: 'linear-gradient(135deg, #0ea5e9 0%, #0d9488 52%, #10b981 100%)',
